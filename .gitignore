@@ -1,0 +1,9 @@
+node_modules/
+.work/
+check/
+video.mp4
+*.log
+*.plugin
+.env*
+.DS_Store
+engine/person
